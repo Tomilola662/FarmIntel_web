@@ -7,10 +7,6 @@ export default function Footer() {
           <p>&copy; Yetunde Babatunde</p>
           <p>{new Date().getFullYear()}</p>
         </div>
-
-        <div style={styles.meta}>
-          Gateway: 127.0.0.1:5000/api/dashboard-data
-        </div>
       </div>
     </footer>
   );

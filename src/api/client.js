@@ -1,7 +1,7 @@
 // Central API client for the TokTok Farm Flask gateway.
 // All requests attach an Authorization: Bearer <token> header.
 
-export const API_BASE_URL = "http://127.0.0.1:5000";
+export const API_BASE_URL = "https://farmintel-flask.onrender.com";
 export const DASHBOARD_ENDPOINT = `${API_BASE_URL}/api/dashboard-data`;
 
 const TOKEN_STORAGE_KEY = "toktok_farm_session_token";
